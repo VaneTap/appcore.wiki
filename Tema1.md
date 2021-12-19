@@ -1,1 +1,1 @@
-![https://github.com/VaneTap/appcore/wiki/Tema1](Video)### tema1
+[.](https://cdn.pixabay.com/photo/2019/07/25/06/51/thuja-4361821__340.jpg)
