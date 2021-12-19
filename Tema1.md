@@ -1,1 +1,1 @@
-[.](https://cdn.pixabay.com/photo/2019/07/25/06/51/thuja-4361821__340.jpg)
+![](https://cdn.pixabay.com/photo/2019/07/25/06/51/thuja-4361821_960_720.jpg)
