@@ -3,6 +3,8 @@
 
 [Home](https://github.com/VaneTap/appcore/wiki)
 
+[Tema1](https://github.com/VaneTap/appcore/wiki/Tema1)
+
 `_sfdsdfsdf_`
 
 **sdfsdf**
