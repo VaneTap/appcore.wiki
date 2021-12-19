@@ -1,1 +1,1 @@
-### tema1
+![https://github.com/VaneTap/appcore/wiki/Tema1](Video)### tema1
